@@ -1,12 +1,16 @@
 
 
-Comparison of techniques for detection of discontinuities in temperature series
-Jean-François Ducré-Robitaille, Lucie A. Vincent, Gilles Boulet,
-2003 - International Journal of Climatology 10.1002/joc.924
-https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1002/joc.924
+    Comparison of techniques for detection of discontinuities in temperature series
+    Jean-François Ducré-Robitaille, Lucie A. Vincent, Gilles Boulet,
+    2003 - International Journal of Climatology 10.1002/joc.924
+    https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1002/joc.924
 
 
-A survey of methods for time series change point detection
-Samaneh Aminikhanghahi, Diane J. Cook,
-2016 - Knowledge and Information Systems 10.1007/s10115-016-0987-z
-https://link.springer.com/article/10.1007%2Fs10115-016-0987-z
+    A survey of methods for time series change point detection
+    Samaneh Aminikhanghahi, Diane J. Cook,
+    2016 - Knowledge and Information Systems 10.1007/s10115-016-0987-z
+    https://link.springer.com/article/10.1007%2Fs10115-016-0987-z
+
+
+https://en.wikipedia.org/wiki/Change_detection  
+https://en.wikipedia.org/wiki/Step_detection
