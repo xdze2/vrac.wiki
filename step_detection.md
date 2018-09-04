@@ -14,3 +14,11 @@
 
 https://en.wikipedia.org/wiki/Change_detection  
 https://en.wikipedia.org/wiki/Step_detection
+
+
+http://people.irisa.fr/Michele.Basseville/  
+http://people.irisa.fr/Michele.Basseville/kniga/  
+ftp://ftp.irisa.fr/local/as/mb/k11.pdf
+
+
+https://ieeexplore.ieee.org/document/1164131/  
