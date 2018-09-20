@@ -3,6 +3,7 @@
 - improvements:
    - hydraulic hammer: +2 stones per click, cost 20 stones
    - Wheelbarrow: +1 stone per click, cost 5 stones
+   - Excavator: +40 stone per click, cost 100 stones
    - an equipment: improvement (i), cost (c)
 
 
