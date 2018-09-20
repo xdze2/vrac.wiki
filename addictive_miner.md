@@ -1,0 +1,5 @@
+- a building cost 100 stones
+- basic miner mines 1 stone per click
+- improvements:
+   - hydraulic hammer: +2 stones per click, cost 20 stones
+   - Wheelbarrow: +1 stone per click, cost 5 stones
